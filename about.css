@@ -1,0 +1,49 @@
+ .navbar{
+   
+    justify-content: flex-end;
+    width: 100%;
+    padding: 20px 50px;
+    background-color: rgb(192, 168, 168);
+    display: flex;
+    box-sizing: border-box;
+   
+   }
+
+    .navbar ul{
+    display: flex;
+    list-style: none;
+    gap: 30px;
+   }
+
+    .navbar ul li a{
+    text-decoration: none;
+    color: black;
+   
+   }
+
+
+   .navbar ul li a:hover{
+    color: lightslategray; 
+   }
+
+   body{
+    background-color: rgb(121, 109, 109);
+   
+   }
+   
+   .container{
+    padding-left: 50px;
+    background-color: rgb(243, 209, 165);
+    padding-top: 20px;
+    padding-bottom: 20px;
+    margin: 100px;
+    border-radius: 10px;
+  
+   }
+
+   
+   *{
+    margin: 0;
+    padding: 0;
+   
+   }
